@@ -204,7 +204,7 @@
     { name: "Dr. Jianhao Jiao", aff: "Lion Rock AI Lab", photo: "images/jianhao_jiao.jpg" },
     { name: "Prof. Ahmed El-Mowafy", aff: "Curtin University", photo: "images/ahmed_elmowafy.jpg" },
     { name: "Dr. Mao Shan", aff: "The University of Sydney", photo: "images/mao_shan.jpg" },
-    { name: "TBA", aff: "", photo: "" },
+    { name: "Tianlan Shao", aff: "Mech-Mind Robotics", photo: "", url: "https://baike.baidu.com/en/item/Shao%20Tianlan/75403" },
     { name: "TBA", aff: "", photo: "" },
   ];
 
@@ -249,7 +249,7 @@
         card.appendChild(avatar);
       }
       card.insertAdjacentHTML("beforeend",
-        `<div class="name">${p.name}</div>` +
+        `<div class="name">${p.url ? `<a href="${p.url}">${p.name}</a>` : p.name}</div>` +
         (p.aff ? `<div class="aff">${p.aff}</div>` : "") +
         (p.role ? `<div class="role">${p.role}</div>` : ""));
       box.appendChild(card);
